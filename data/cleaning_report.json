@@ -1,0 +1,36 @@
+{
+  "source": "https://raw.githubusercontent.com/YBIFoundation/Dataset/main/Car%20Price.csv",
+  "raw_rows": 4340,
+  "clean_rows": 3577,
+  "duplicates_removed": 763,
+  "outliers_capped": {
+    "Selling_Price": 170,
+    "KM_Driven": 106
+  },
+  "missing_values_after_cleaning": 0,
+  "encoding": {
+    "Fuel": {
+      "Cng": 0,
+      "Diesel": 1,
+      "Electric": 2,
+      "Lpg": 3,
+      "Petrol": 4
+    },
+    "Seller_Type": {
+      "Dealer": 0,
+      "Individual": 1,
+      "Trustmark Dealer": 2
+    },
+    "Transmission": {
+      "Automatic": 0,
+      "Manual": 1
+    },
+    "Owner": {
+      "First Owner": 0,
+      "Fourth & Above Owner": 1,
+      "Second Owner": 2,
+      "Test Drive Car": 3,
+      "Third Owner": 4
+    }
+  }
+}

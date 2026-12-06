@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+data/car_price_raw.csv
+data/car_price_cleaned.csv
+database/automobile.db
+frontend/static/charts/*.png
